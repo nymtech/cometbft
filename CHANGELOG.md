@@ -6,6 +6,10 @@
 
 ### BUG FIXES
 
+- `[rpc]` release WebSocket response contexts after each subscription event,
+  preventing cancellation functions from accumulating for long-lived clients
+  ([\#6083](https://github.com/cometbft/cometbft/pull/6083))
+
 ### IMPROVEMENTS
 - `[statesync]` Add configurable `max-snapshot-chunks` parameter to validate max amount of chunks in a `SnapshotResponse`.
   ([\#5548](https://github.com/cometbft/cometbft/pull/5548))
